@@ -18,14 +18,30 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!post) {
     return { title: "Post not found — STYBL" }
   }
+  const title = `${post.title} — STYBL`
   return {
-    title: `${post.title} — STYBL`,
+    title,
     description: post.dek,
     openGraph: {
       title: post.title,
       description: post.dek,
       type: "article",
       publishedTime: post.publishedAt,
+      images: [
+        {
+          url: "/og-image.svg",
+          width: 1200,
+          height: 630,
+          alt: post.title,
+        },
+      ],
+    },
+    // Override root layout twitter fields so X/social cards use the article, not waitlist copy.
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.dek,
+      images: ["/og-image.svg"],
     },
   }
 }

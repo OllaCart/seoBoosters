@@ -6,6 +6,16 @@ import { formatNewsDate, getAllNewsPosts } from "@/lib/news"
 export const metadata: Metadata = {
   title: "News — STYBL",
   description: "Stablecoin and crypto-infrastructure news from STYBL.",
+  openGraph: {
+    title: "News — STYBL",
+    description: "Stablecoin and crypto-infrastructure news from STYBL.",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "News — STYBL",
+    description: "Stablecoin and crypto-infrastructure news from STYBL.",
+  },
 }
 
 export default function NewsIndexPage() {
