@@ -506,6 +506,16 @@ export function WaitlistLanding() {
             Be the first to know when STYBL launches. Stay stable, stay informed.
           </p>
 
+          <p className="mt-4 text-sm text-slate-300">
+            Read our latest:{" "}
+            <a
+              href="/news/should-we-trust-cryptography"
+              className="font-semibold text-yellow-400 underline decoration-yellow-400/50 hover:text-yellow-300 hover:decoration-yellow-300"
+            >
+              Should we still trust cryptography?
+            </a>
+          </p>
+
           <div className="mt-4 rounded-lg border border-blue-500/30 bg-blue-950/30 px-4 py-3 backdrop-blur-sm">
             <p className="text-sm text-blue-300">
               Check out a link from our Sponsor:{" "}
